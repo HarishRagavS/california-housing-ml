@@ -7,6 +7,10 @@ ITCS 3156 final project. This project predicts the median house value of Califor
 ## Data
 California Housing dataset (1990 U.S. census), loaded directly from scikit-learn, so no download is needed. 20,640 rows and 8 features; the target is the median house value in units of $100,000. 20,509 rows remain after removing 131 outliers
 
+## Dataset
+
+California Housing (1990 U.S. census), loaded with sklearn.datasets.fetch_california_housing(as_frame=True). It downloads automatically when you run the notebook. Documentation: https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html
+
 ## Results
 | Model | RMSE | R² |
 | --- | --- | --- |
